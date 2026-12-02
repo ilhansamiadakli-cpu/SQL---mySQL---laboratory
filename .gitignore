@@ -1,0 +1,40 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# VS Code / local IDE settings
+.vscode/
+.idea/
+
+# Credentials and local configuration
+.env
+.env.*
+!.env.example
+.my.cnf
+
+# Local database backups and exports
+/backups/
+/yedekler/
+/exports/
+/disari-aktarimlar/
+*.sql.gz
+*.dump
+*.bak
+
+# MySQL local data files (never commit a server data directory)
+*.ibd
+ibdata*
+ibtmp*
+ib_logfile*
+*.err
+*.pid
+*.sock
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# IMPORTANT:
+# Do not add a blanket *.sql rule.
+# Tracked .sql files are the actual learning exercises in this repository.
